@@ -1,0 +1,19 @@
+{
+  "login": "josipdom",
+  "place": "Zagreb",
+  "weather": {
+    "code": 3,
+    "kind": "cloudy",
+    "intensity": 1,
+    "desc": "overcast",
+    "temp": 1,
+    "wind": 4,
+    "cloud": 100,
+    "ok": true
+  },
+  "season": "winter",
+  "daynight": "night",
+  "sunrise": "2026-12-12T06:27:43.755Z",
+  "sunset": "2026-12-12T15:11:53.216Z",
+  "generatedAt": "2026-12-12T03:08:47.868Z"
+}
